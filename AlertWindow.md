@@ -1,2 +1,1 @@
-"https://user-images.githubusercontent.com/55163619/73799473-b4e9eb80-477b-11ea-95a1-53187e79ffbb.png">
-<img width="385" alt="Login" src="https://user-images.githubusercontent.com/55163619/73799478-b61b1880-477b-11ea-82f3-d51e54646da9.png"
+"https://user-images.githubusercontent.com/55163619/73799478-b61b1880-477b-11ea-82f3-d51e54646da9.png"
